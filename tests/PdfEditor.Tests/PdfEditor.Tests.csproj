@@ -12,8 +12,8 @@
     <!-- Nur fuer die Rendertests: WriteableBitmap braucht eine Avalonia-
          Plattform, Headless liefert eine ohne Fenster. Version wie Avalonia
          im Hauptprojekt. -->
-    <PackageReference Include="Avalonia.Headless" Version="12.1.6" />
-    <PackageReference Include="coverlet.collector" Version="10.1.0" />
+    <PackageReference Include="Avalonia.Headless" Version="12.2.0" />
+    <PackageReference Include="coverlet.collector" Version="10.1.1" />
     <!-- Writes the JUnit report the pipeline reads to put a test count into the
          pull request comment. dotnet test's own trx format is not JUnit, and
          JUnit is the one format every project in this account emits. -->
